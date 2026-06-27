@@ -107,6 +107,14 @@ python -m notebook notebooks/fraud_detection.ipynb
 | `09_resampling_comparison.png` | Original vs SMOTE vs NearMiss comparison |
 | `10_feature_importance.png` | Top 20 features from Random Forest |
 
+### Sample Charts
+
+![Class Distribution](outputs/figures/01_class_distribution.png)
+
+![ROC Curves](outputs/figures/05_roc_curves.png)
+
+![Precision-Recall Curves](outputs/figures/06_precision_recall_curves.png)
+
 ---
 
 ## 🧠 Machine Learning Pipeline
